@@ -1,0 +1,357 @@
+* {
+  padding: 0px;
+  margin: 0px;
+  font-family: sans-serif;
+  box-sizing: border-box;
+}
+
+#header {
+  display: flex;
+  justify-content: space-between;
+}
+
+body {
+  background-image: url("https://hoang0211.github.io/netflix-clone/static/media/home-bg.e85ef9d3e583db75072a.jpg");
+}
+main {
+  background: rgba(0, 0, 0, 0.6);
+}
+
+/* ##########*************Header****************#############*/
+
+.logo {
+  margin-left: 120px;
+  height: 130px;
+}
+
+#SignIn {
+  margin-right: 40px;
+  margin-top: 20px;
+  height: 35px;
+  width: 80px;
+  background: red;
+  border: none;
+  color: aliceblue;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.second {
+  margin-top: 10px;
+}
+
+/* Language dropdown */
+.language-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.lang-btn {
+  background: transparent;
+  color: #fff;
+  border: solid 1px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 40px;
+  border-radius: 5px;
+}
+
+.lang-icon {
+  margin-right: 10px;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0;
+  min-width: 120px;
+  border: 1px solid #333;
+  border-radius: 6px;
+}
+
+.dropdown-content a {
+  color: #fff;
+  padding: 10px;
+  text-decoration: none;
+  display: block;
+}
+
+.dropdown-content a:hover {
+  background: #333;
+}
+
+/* Show dropdown on hover */
+.language-dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/*################*****************Promo Container***************#####################*/
+
+.promo-container {
+  font-family: Arial, sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Content box */
+.content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  max-width: 600px;
+  padding: 20px;
+}
+
+.content h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.price {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.cta {
+  margin-bottom: 20px;
+}
+
+/* Form styling */
+.signup-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.signup-form input {
+  margin-top: 19px;
+  height: 60px;
+  width: 50%;
+  border: solid 1px rgb(153, 149, 149);
+  border-radius: 4px;
+  background: none;
+  color: white;
+}
+
+.signup-form button {
+  margin-top: 19px;
+  height: 60px;
+  width: 30%;
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.signup-form button:hover {
+  background-color: #f6121d;
+}
+
+.carousel-container {
+  margin-left: 100px;
+  width: 90%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  display: flex;
+}
+
+.carousel {
+  display: flex;
+  gap: 35px;
+}
+
+.carousel img {
+  width: 200px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+  flex-shrink: 0;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.1s ease;
+}
+
+/* Hide scrollbar */
+.carousel-container::-webkit-scrollbar {
+  display: none;
+}
+
+.carousel img:hover {
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.7);
+  transform: scale(1.05); /* smooth zoom */
+}
+
+.card-container {
+  padding: 60px;
+  display: flex;
+  justify-content: space-evenly;
+  height: 400px;
+}
+
+.card {
+  color: white;
+  width: 400px;
+  height: 100%;
+  background: linear-gradient(to bottom, #090328, #3a1a0b);
+  margin: 20px;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.card p {
+  padding-top: 15px;
+}
+
+.faq {
+  max-width: 1350px;
+  margin: 40px auto;
+}
+
+.faq-item {
+  background: #444343;
+  margin: 10px 0;
+  border-radius: 5px;
+}
+
+.faq-question {
+  width: 100%;
+  height: 100px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.2rem;
+  text-align: left;
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-question:hover {
+  background: #333;
+}
+
+.plus {
+  font-size: 1.5rem;
+  color: #fff;
+}
+
+.cta1 {
+  color: white;
+  margin: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* .promo-container1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  margin: 20px;
+} */
+
+.signup-form1 {
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  background: none;
+}
+
+.signup-form1 input {
+  width: 30%;
+  background: none;
+  color: white;
+  padding: 20px;
+  border: solid 1px gray;
+  border-radius: 8px;
+}
+
+.getS1 {
+  width: 15%;
+  background: none;
+  color: white;
+  padding: 20px;
+  background-color: #e50914;
+  border-radius: 8px;
+}
+
+.footer {
+  color: #757575;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  margin: 20px;
+}
+
+.footer-top {
+  margin-bottom: 20px;
+}
+
+.footer-top a {
+  color: #757575;
+  text-decoration: none;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a {
+  color: #757575;
+  /* text-decoration: none; */
+  font-size: 0.9rem;
+  display: block;
+  margin: 8px 0;
+  padding: 6px;
+}
+
+/* .footer-links a:hover {
+  text-decoration: underline;
+  color: #fff;
+} */
+
+.footer-bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.language {
+  background: #000;
+  color: #757575;
+  border: 1px solid #757575;
+  padding: 5px 10px;
+  border-radius: 3px;
+  width: fit-content;
+}
+
+.region {
+  font-size: 0.9rem;
+}
+
+.note {
+  font-size: 0.75rem;
+  color: #555;
+}
